@@ -131,12 +131,12 @@ const SeatingLayout = ({ showToast }) => {
                       <button
                         key={seat.seatNumber}
                         onClick={() => handleSeatClick(seat)}
-                        className={`aspect-[4/3] rounded-xl flex flex-col justify-between p-3 border text-left transition-all duration-200 relative ${
+                        className={`aspect-[4/3] rounded-lg flex flex-col justify-between p-3 border text-left transition-all duration-150 relative ${
                           isOccupied
-                            ? 'bg-blue-950/20 border-blue-600/70 hover:border-blue-500 text-blue-400 shadow-lg shadow-blue-600/5'
-                            : 'bg-emerald-950/10 border-emerald-600/30 hover:border-emerald-500 text-emerald-400'
+                            ? 'bg-slate-900/40 border-blue-600/50 hover:bg-slate-900 text-blue-400'
+                            : 'bg-slate-900/10 border-emerald-600/25 hover:border-emerald-600/60 text-emerald-400'
                         } ${
-                          isSelected ? 'ring-2 ring-indigo-500 ring-offset-2 ring-offset-darkBg scale-102 font-bold' : ''
+                          isSelected ? 'ring-1 ring-blue-500 border-blue-500 font-bold' : ''
                         }`}
                       >
                         {/* Seat Code */}

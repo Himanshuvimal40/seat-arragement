@@ -99,27 +99,25 @@ const AiAssistant = ({ showToast }) => {
               >
                 {msg.text}
 
-                {/* Structured JSON Action Details */}
+                {/* Structured Action Details */}
                 {msg.actionDetails && (
-                  <div className="mt-3 pt-3 border-t border-slate-800/80 font-mono text-[9px] text-slate-400 space-y-1">
-                    <div className="flex gap-1.5 items-center text-emerald-400 font-semibold mb-1">
+                  <div className="mt-3 pt-3 border-t border-slate-800/80 text-[10px] text-slate-400 space-y-1.5">
+                    <div className="flex gap-1.5 items-center text-blue-400 font-semibold mb-1">
                       <Terminal size={10} />
-                      <span>Parsed Structured Action:</span>
+                      <span>Action Details</span>
                     </div>
-                    <div className="bg-slate-950 p-2.5 rounded-lg border border-slate-900/50">
-                      <div>{`{`}</div>
-                      <div className="pl-4">{`"action": "${msg.actionDetails.action}",`}</div>
-                      <div className="pl-4">{`"employee": "${msg.actionDetails.employee || 'null'}",`}</div>
+                    <div className="bg-slate-950 p-3 rounded-lg border border-slate-905 flex flex-wrap gap-x-4 gap-y-1.5">
+                      <div className="flex gap-1"><span className="text-slate-500 font-medium">Operation:</span> <span className="text-slate-300 font-mono font-bold uppercase">{msg.actionDetails.action}</span></div>
+                      <div className="flex gap-1"><span className="text-slate-500 font-medium">Target Staff:</span> <span className="text-slate-300 font-bold">{msg.actionDetails.employee}</span></div>
                       {msg.actionDetails.employee2 && (
-                        <div className="pl-4">{`"employee2": "${msg.actionDetails.employee2}",`}</div>
+                        <div className="flex gap-1"><span className="text-slate-500 font-medium">Partner Staff:</span> <span className="text-slate-300 font-bold">{msg.actionDetails.employee2}</span></div>
                       )}
                       {msg.actionDetails.from && (
-                        <div className="pl-4">{`"from": "${msg.actionDetails.from}",`}</div>
+                        <div className="flex gap-1"><span className="text-slate-500 font-medium">From:</span> <span className="text-slate-300 font-mono font-bold">{msg.actionDetails.from}</span></div>
                       )}
                       {msg.actionDetails.to && (
-                        <div className="pl-4">{`"to": "${msg.actionDetails.to}"`}</div>
+                        <div className="flex gap-1"><span className="text-slate-500 font-medium">To:</span> <span className="text-slate-300 font-mono font-bold">{msg.actionDetails.to}</span></div>
                       )}
-                      <div>{`}`}</div>
                     </div>
                   </div>
                 )}

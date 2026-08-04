@@ -83,13 +83,13 @@ const Dashboard = ({ showToast }) => {
         {statCards.map((card, i) => {
           const Icon = card.icon;
           return (
-            <div key={i} className={`glass-panel p-6 flex items-center justify-between shadow-lg ${card.shadow}`}>
+            <div key={i} className="glass-panel p-6 flex items-center justify-between">
               <div>
-                <span className="text-xs font-semibold text-slate-500 uppercase tracking-wider">{card.label}</span>
-                <h3 className="text-3xl font-extrabold mt-2 text-white">{card.value}</h3>
+                <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">{card.label}</span>
+                <h3 className="text-3xl font-bold mt-2 text-white">{card.value}</h3>
               </div>
-              <div className={`w-12 h-12 rounded-xl bg-gradient-to-tr ${card.color} flex items-center justify-center text-white shadow-lg`}>
-                <Icon size={20} />
+              <div className="w-10 h-10 rounded-lg bg-slate-900 border border-slate-850 flex items-center justify-center text-slate-400">
+                <Icon size={16} />
               </div>
             </div>
           );
@@ -118,7 +118,7 @@ const Dashboard = ({ showToast }) => {
                     </div>
                     <div className="w-full bg-slate-950 h-2.5 rounded-full overflow-hidden border border-slate-900">
                       <div
-                        className="bg-gradient-to-r from-blue-600 to-indigo-500 h-full rounded-full transition-all duration-500"
+                        className="bg-blue-600 h-full rounded-full transition-all duration-500"
                         style={{ width: `${percent}%` }}
                       ></div>
                     </div>
