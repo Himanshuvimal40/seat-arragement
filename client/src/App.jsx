@@ -53,15 +53,6 @@ const NavigationLayout = ({ children, notification }) => {
           })}
         </nav>
 
-        {/* Footer */}
-        <div className="p-4 border-t border-slate-900/80">
-          <div className="flex items-center gap-3 px-3 py-2 bg-slate-900/30 rounded-xl border border-slate-900/50">
-            <Terminal size={14} className="text-blue-500" />
-            <div className="text-[10px] text-slate-500 font-mono">
-              v1.0.0 • AI-Enabled
-            </div>
-          </div>
-        </div>
       </aside>
 
       {/* Main Content Area */}
