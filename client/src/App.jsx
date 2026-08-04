@@ -74,11 +74,6 @@ const NavigationLayout = ({ children, notification }) => {
             </h1>
           </div>
           <div className="flex items-center gap-4">
-            {/* Quick API Key Info */}
-            <div className="text-[11px] px-3 py-1 bg-slate-900/50 border border-slate-800 rounded-full text-slate-400 flex items-center gap-2">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shadow-sm shadow-emerald-500"></span>
-              Backend Active
-            </div>
           </div>
         </header>
 
