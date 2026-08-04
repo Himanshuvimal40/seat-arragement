@@ -1,8 +1,7 @@
 /* 
-  SeatingFlow AI - Enterprise UI Design System
-  Refactored for Real-World, Human-Designed SaaS Aesthetics (similar to Linear, Vercel, and Stripe).
-  Uses Times New Roman for an editorial, high-end corporate feeling, but drops generic "AI-neon/cyberpunk" tropes
-  in favor of clean borders, structured grid layouts, solid accessible colors, and premium spacing.
+  Employee Seating Management System - Split Panel Theme
+  Left Sidebar: Black
+  Right Dashboard & Content: White (Light Theme)
 */
 
 @tailwind base;
@@ -11,32 +10,30 @@
 
 @layer base {
   :root {
-    --bg-base: #0b0c10;
-    --bg-surface: #12131a;
-    --bg-card: #181922;
-    --bg-hover: #1e202d;
+    /* Right Side Content Area Variables (Light SaaS Theme) */
+    --bg-base: #f8fafc;
+    --bg-surface: #ffffff;
+    --bg-card: #ffffff;
+    --bg-hover: #f8fafc;
     
-    --border-subtle: #222433;
+    --border-subtle: #e2e8f0;
     --border-focus: #3b82f6;
     
-    --text-primary: #f3f4f6;
-    --text-secondary: #9ca3af;
-    --text-muted: #6b7280;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
     
-    /* Accessible, flat colors - no harsh glowing shadows */
-    --color-success: #10b981;
-    --color-success-bg: rgba(16, 185, 129, 0.08);
+    --color-success: #059669;
+    --color-success-bg: #f0fdf4;
     
-    --color-occupied: #3b82f6;
-    --color-occupied-bg: rgba(59, 130, 246, 0.08);
-    
-    --transition-standard: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --color-occupied: #2563eb;
+    --color-occupied-bg: #eff6ff;
   }
 
   body {
     font-family: 'Times New Roman', Times, Baskerville, Georgia, serif;
-    background-color: var(--bg-base);
-    color: var(--text-primary);
+    background-color: var(--bg-base) !important;
+    color: var(--text-primary) !important;
     min-height: 100vh;
     @apply antialiased;
   }
@@ -44,61 +41,312 @@
   h1, h2, h3, h4, h5, h6 {
     font-family: 'Times New Roman', Times, Baskerville, Georgia, serif;
     font-weight: 700;
-    color: var(--text-primary);
+    color: var(--text-primary) !important;
     letter-spacing: -0.01em;
   }
 }
 
-/* Structural Layouts - Real-world SaaS panels */
+/* LEFT SIDE PANEL: Light Gray Theme */
+aside {
+  background-color: #f1f5f9 !important;
+  border-right: 1px solid #e2e8f0 !important;
+}
+
+aside span.bg-clip-text {
+  background: none !important;
+  background-clip: unset !important;
+  -webkit-text-fill-color: #0f172a !important;
+  color: #0f172a !important;
+}
+
+aside a {
+  color: #475569 !important;
+  transition: all 150ms ease;
+}
+
+aside a:hover {
+  color: #0f172a !important;
+  background-color: rgba(0, 0, 0, 0.04) !important;
+}
+
+aside a.bg-blue-600 {
+  background-color: #2563eb !important;
+  color: #ffffff !important;
+}
+
+aside svg {
+  color: #64748b !important;
+}
+
+aside a.bg-blue-600 svg {
+  color: #ffffff !important;
+}
+
+/* RIGHT SIDE PANEL: Content Area Light Theme Overrides */
+header {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+header h1, header span {
+  color: #0f172a !important;
+}
+
+header div.bg-slate-900\/50 {
+  background-color: #f1f5f9 !important;
+  border-color: #e2e8f0 !important;
+  color: #475569 !important;
+}
+
+main {
+  background-color: #f8fafc !important;
+}
+
+/* Panels, Cards & Modals */
 .glass-panel {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05) !important;
   border-radius: 12px;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
 }
 
 .glass-card {
-  background-color: var(--bg-card);
-  border: 1px solid var(--border-subtle);
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
   border-radius: 8px;
-  transition: all var(--transition-standard);
 }
 
 .glass-card:hover {
-  background-color: var(--bg-hover);
-  border-color: #33364f;
+  background-color: #f8fafc !important;
+  border-color: #cbd5e1 !important;
 }
 
-/* Desk grid styles - Made to look like a realistic office architectural map */
-.desk-grid-seat {
-  aspect-ratio: 1.3 / 1;
-  border-radius: 6px;
-  transition: all var(--transition-standard);
-  font-size: 0.8rem;
-  border-width: 1px;
+/* Text Colors */
+.text-slate-100 { color: #0f172a !important; }
+.text-slate-200 { color: #1e293b !important; }
+.text-slate-300 { color: #334155 !important; }
+.text-slate-400 { color: #475569 !important; }
+.text-slate-500 { color: #64748b !important; }
+.text-gray-100 { color: #0f172a !important; }
+.text-gray-400 { color: #475569 !important; }
+
+/* Dashboard Card Tweaks */
+.bg-slate-900 {
+  background-color: #f8fafc !important;
+  border-color: #cbd5e1 !important;
+  color: #475569 !important;
 }
 
-/* Remove pulsing glowing animations. Use solid, clean focus rings for changes instead */
-.seat-highlighted {
-  outline: 2px solid var(--border-focus);
-  outline-offset: 2px;
+/* Forms & Inputs */
+input, select, textarea {
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #0f172a !important;
 }
 
-/* Custom scrollbars */
-::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+input:focus, select:focus, textarea:focus {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15) !important;
 }
 
-::-webkit-scrollbar-track {
-  background: var(--bg-base);
+input::placeholder {
+  color: #94a3b8 !important;
 }
 
-::-webkit-scrollbar-thumb {
-  background: var(--border-subtle);
-  border-radius: 3px;
+.bg-slate-950\/20 {
+  background-color: #f8fafc !important;
+  border-color: #e2e8f0 !important;
 }
 
-::-webkit-scrollbar-thumb:hover {
-  background: var(--text-muted);
+.bg-slate-950, .bg-slate-950\/60 {
+  background-color: #f0f9ff !important; /* Muted light sky blue */
+  border-color: #bae6fd !important; /* Soft sky blue border */
+  color: #0369a1 !important; /* Sky blue dark text */
+}
+
+/* Tables */
+table thead tr {
+  background-color: #f8fafc !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+table thead th {
+  color: #64748b !important;
+  font-weight: 600 !important;
+}
+
+table tbody tr {
+  border-bottom: 1px solid #f1f5f9 !important;
+}
+
+table tbody tr:hover {
+  background-color: #f8fafc !important;
+}
+
+table tbody td {
+  color: #334155 !important;
+}
+
+table tbody td.text-slate-100 {
+  color: #0f172a !important;
+}
+
+/* Modal Dialogs */
+.modal-overlay, div.fixed.bg-black\/70, div.fixed.bg-black\/80 {
+  background-color: rgba(15, 23, 42, 0.3) !important;
+  backdrop-filter: blur(4px) !important;
+}
+
+.modal-content, div.fixed .glass-panel {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* Seating Grid Design */
+.bg-slate-950\/10 {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+
+.bg-slate-900\/40 {
+  background-color: #eff6ff !important;
+  border-color: #bfdbfe !important;
+  color: #1e40af !important;
+}
+
+.bg-slate-900\/10 {
+  background-color: #f0fdf4 !important;
+  border-color: #bbf7d0 !important;
+  color: #166534 !important;
+}
+
+.border-slate-900 {
+  border-color: #e2e8f0 !important;
+}
+
+.bg-blue-950\/40 {
+  background-color: #dbeafe !important;
+  border-color: #93c5fd !important;
+  color: #1e40af !important;
+}
+
+.text-emerald-400 { color: #059669 !important; }
+.text-blue-400 { color: #2563eb !important; }
+
+/* Active select focus outline */
+.ring-offset-darkBg {
+  --tw-ring-offset-color: #ffffff !important;
+}
+
+/* AI assistant Chat styles override */
+div.chat-input-form input {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+.bg-slate-900\/60 {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+  color: #1e293b !important;
+}
+
+/* Suggestions chips */
+button.group.bg-slate-900\/40 {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+  color: #475569 !important;
+}
+
+button.group.bg-slate-900\/40:hover {
+  background-color: #f8fafc !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+/* Action details logger block inside chat */
+.bg-slate-950.p-3 {
+  background-color: #f0f9ff !important;
+  border-color: #bae6fd !important;
+}
+
+.bg-slate-950.p-3 span.text-slate-350 {
+  color: #0f172a !important;
+}
+
+.text-indigo-500 {
+  color: #4f46e5 !important;
+}
+
+/* Stat icons custom styling rules */
+.bg-slate-900.border.border-slate-850 {
+  background-color: #f8fafc !important;
+  border-color: #cbd5e1 !important;
+}
+
+/* Toast */
+div.fixed.bg-emerald-950\/80 {
+  background-color: #f0fdf4 !important;
+  border-color: #86efac !important;
+  color: #166534 !important;
+}
+
+div.fixed.bg-rose-950\/80 {
+  background-color: #fef2f2 !important;
+  border-color: #fca5a5 !important;
+  color: #991b1b !important;
+}
+
+/* Global Font Scaling Overrides */
+body {
+  font-size: 17px !important;
+}
+
+h1 { font-size: 2.1rem !important; }
+h2 { font-size: 1.7rem !important; }
+h3 { font-size: 1.45rem !important; }
+h4 { font-size: 1.25rem !important; }
+
+/* Scale up tailwind font utility classes */
+.text-xs {
+  font-size: 0.825rem !important; /* ~13px instead of 12px */
+}
+.text-sm {
+  font-size: 0.95rem !important; /* ~15px instead of 14px */
+}
+.text-base {
+  font-size: 1.05rem !important; /* ~17px instead of 16px */
+}
+
+/* Specific elements font size tweaks */
+aside a {
+  font-size: 0.95rem !important;
+}
+.desk-grid-seat, .desk-cell {
+  font-size: 0.95rem !important;
+}
+.desk-emp-name {
+  font-size: 0.85rem !important;
+}
+.chat-bubble {
+  font-size: 0.95rem !important;
+}
+.chat-bubble-action {
+  font-size: 0.85rem !important;
+}
+table thead th {
+  font-size: 0.85rem !important;
+}
+table tbody td {
+  font-size: 0.95rem !important;
+}
+input, select, textarea {
+  font-size: 0.95rem !important;
+}
+.suggestion-chip {
+  font-size: 0.8rem !important;
+}
+.help-text {
+  font-size: 0.825rem !important;
 }
