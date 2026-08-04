@@ -1,4 +1,4 @@
-# SeatingFlow AI - Employee Seating Management System
+# Employee Seating Management System
 
 An AI-Powered Full-Stack Employee Seating Management System. Designed using React + Vite + Tailwind CSS for the frontend, Node.js + Express.js for the backend API, MongoDB Atlas (with local JSON fallback) for the database, and Google Gemini API to parse seating commands in natural language.
 

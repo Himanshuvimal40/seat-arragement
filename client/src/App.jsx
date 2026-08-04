@@ -27,7 +27,7 @@ const NavigationLayout = ({ children, notification }) => {
             <Grid size={18} className="text-white" />
           </div>
           <span className="font-extrabold text-xl tracking-tight bg-gradient-to-r from-white via-slate-200 to-indigo-300 bg-clip-text text-transparent">
-            SeatingFlow
+            Seating Arrangement
           </span>
         </div>
 
